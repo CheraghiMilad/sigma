@@ -4164,3 +4164,14 @@ https://symantec-enterprise-blogs.security.com/threat-intelligence/harvester-new
 https://www.sans.org/blog/defending-against-scattered-spider-and-the-com-with-cybercrime-intelligence/
 https://www.spamhaus.org/reputation-statistics/cctlds/domains/
 https://web.archive.org/web/20230329170326/https://blog.menasec.net/2019/02/threat-hunting-21-procdump-or-taskmgr.html
+https://learn.microsoft.com/en-us/azure/role-based-access-control/resource-provider-operations#microsoftkubernetes
+https://www.giac.org/paper/gcih/266/review-ftp-protocol-cyber-defense-initiative/102802
+https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-mfa-policy
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/takeown
+https://learn.microsoft.com/en-us/windows/win32/debug/configuring-automatic-debugging
+https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks#new-country
+https://labs.yarix.com/2025/06/doppelganger-an-advanced-lsass-dumper-with-process-cloning/
+https://cloud.hacktricks.xyz/pentesting-cloud/aws-security/aws-privilege-escalation/aws-rds-privesc#rds-modifydbinstance
+https://www.loobins.io/binaries/nscurl/
+https://pwn.guide/free/web/crushftp
+https://learn.microsoft.com/en-us/sql/t-sql/statements/alter-server-audit-transact-sql?view=sql-server-ver16
